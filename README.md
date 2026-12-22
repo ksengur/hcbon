@@ -1,6 +1,6 @@
 # Selection-Aware Calibration for Best-of-N Generative Restoration
 
-Code for the paper *Selection-Aware Calibration for Best-of-N Generative Restoration* by Abdulkadir Sengur, Massimo Salvi, Yan Tian and Rajendra Acharya
+Code for the paper *Selection-Aware Calibration for Best-of-N Generative Restoration* by Yagmur Olmez, Abdulkadir Sengur, Massimo Salvi, Yan Tian, Hao Lu and Rajendra Acharya
 (submitted to IEEE Transactions on Image Processing).
 
 HC-BoN chooses among N generated candidates or keeps the reference, and calibrates the whole select-then-deploy
@@ -106,7 +106,7 @@ Code: MIT (see `LICENSE`). The datasets are subject to their own licences and ar
 ```bibtex
 @article{hcbon2026,
   title   = {Selection-Aware Calibration for Best-of-N Generative Restoration},
-  author  = {Sengur, Abdulkadir and Salvi, Massimo and Tian, Yan and Acharya, Rajendra},
+  author  = {Olmez, Yagmur and Sengur, Abdulkadir and Salvi, Massimo and Tian, Yan and Lu, Hao and Acharya, Rajendra},
   journal = {IEEE Transactions on Image Processing},
   note    = {submitted},
   year    = {2026}
